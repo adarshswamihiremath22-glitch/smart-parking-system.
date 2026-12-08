@@ -1,0 +1,131 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f6fb;
+  color: #1f2937;
+}
+
+header {
+  background: #142d4e;
+  color: white;
+  padding: 28px 6%;
+}
+
+header h1 {
+  margin: 0 0 8px;
+}
+
+header p {
+  margin: 0;
+  color: #d6e3f5;
+}
+
+main {
+  max-width: 1100px;
+  margin: 28px auto;
+  padding: 0 18px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.stats article, .panel {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 3px 14px #142d4e12;
+}
+
+.stats span {
+  display: block;
+  color: #64748b;
+  margin-bottom: 10px;
+}
+
+.stats strong {
+  font-size: 28px;
+}
+
+.panel {
+  margin-bottom: 20px;
+}
+
+.slot-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(90px, 1fr));
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.slot {
+  border: 2px solid #16a36a;
+  background: #e7f8ef;
+  color: #126b47;
+  border-radius: 9px;
+  padding: 15px 6px;
+  cursor: pointer;
+  display: grid;
+  gap: 6px;
+}
+
+.slot.occupied {
+  border-color: #dc5555;
+  background: #ffeded;
+  color: #a52d2d;
+}
+
+.slot .car {
+  font-size: 23px;
+}
+
+button {
+  border: 0;
+  border-radius: 8px;
+  padding: 12px 18px;
+  background: #1769aa;
+  color: white;
+  cursor: pointer;
+  margin: 4px 8px 4px 0;
+}
+
+button:hover {
+  opacity: 0.88;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+th, td {
+  border-bottom: 1px solid #e5eaf0;
+  padding: 12px 8px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+#message {
+  color: #a52d2d;
+}
+
+@media (max-width: 650px) {
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .slot-grid {
+    grid-template-columns: repeat(2, minmax(90px, 1fr));
+  }
+}

@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Parking Dashboard</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <h1>Smart Parking System</h1>
+    <p>Parking Occupancy and Guidance Dashboard</p>
+  </header>
+
+  <main>
+    <section class="stats">
+      <article><span>Total slots</span><strong id="total">--</strong></article>
+      <article><span>Available</span><strong id="available">--</strong></article>
+      <article><span>Occupied</span><strong id="occupied">--</strong></article>
+      <article><span>Occupancy</span><strong id="occupancy">--</strong></article>
+    </section>
+
+    <section class="panel">
+      <h2>Parking Slot Map</h2>
+      <p>Click a slot to change its status manually.</p>
+      <div id="slotGrid" class="slot-grid">Loading slots...</div>
+    </section>
+
+    <section class="panel controls">
+      <button id="simulateBtn">Simulate Vehicle Entry / Exit</button>
+      <button id="recommendBtn">Find Nearest Available Slot</button>
+      <h3 id="recommended">No recommendation yet</h3>
+      <p id="recommendText"></p>
+    </section>
+
+    <section class="panel">
+      <h2>Recent Parking Activity</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Slot</th><th>Activity</th><th>Time</th></tr>
+          </thead>
+          <tbody id="history">
+            <tr><td colspan="3">Loading...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <p id="message" role="status"></p>
+  </main>
+
+  <script src="/script.js"></script>
+</body>
+</html>
